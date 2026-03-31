@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cube Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f4f4f4;
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            font-size: 16px;
+        }
+        #result {
+            font-size: 20px;
+            color: green;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Cube Calculator</h1>
+
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <br>
+    <button onclick="calculateCube()">Calculate Cube</button>
+
+    <div id="result"></div>
+
+    <script>
+        function calculateCube() {
+            let num = document.getElementById("numberInput").value;
+
+            if (num === "") {
+                document.getElementById("result").innerText = "Please enter a number!";
+                return;
+            }
+
+            let cube = num * num * num;
+
+            document.getElementById("result").innerText = 
+                "Cube of " + num + " is " + cube;
+        }
+    </script>
+
+</body>
+</html>
